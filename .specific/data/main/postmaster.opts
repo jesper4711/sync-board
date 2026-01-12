@@ -1,0 +1,1 @@
+/Users/jesper/.specific/bin/postgres/18.1/darwin-arm64/bin/postgres "-D" "/Users/jesper/dev/specific-demos/sync-board/.specific/data/main" "-p" "49941" "-h" "127.0.0.1" "-k" "" "-c" "wal_level=logical"
